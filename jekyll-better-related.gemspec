@@ -8,11 +8,11 @@ Gem::Specification.new do |spec|
   spec.authors       = ["Jason Chance"]
   spec.email         = ["jason@jasonchance.com"]
 
-  spec.summary       = "Relevance-scored related posts for Jekyll — because the built-in is useless."
-  spec.description   = "jekyll-better-related replaces Jekyll's built-in related_posts (which is just recency) with a proper relevance scorer using tag overlap, category match, and title keyword overlap. Drop-in replacement — no theme changes required."
+  spec.summary       = "Relevance-scored related posts for Jekyll, available as page.related_posts."
+  spec.description   = "jekyll-better-related scores every post against the others on shared tags, categories and title keywords, minus a capped recency penalty, and sets the best matches as page.related_posts. It does not change Jekyll's built-in site.related_posts, so layouts need to read page.related_posts."
   spec.homepage      = "https://github.com/jchance/jekyll-better-related"
   spec.license       = "MIT"
-  spec.required_ruby_version = ">= 2.7.0"
+  spec.required_ruby_version = ">= 3.0"
 
   spec.metadata["homepage_uri"]    = spec.homepage
   spec.metadata["source_code_uri"] = spec.homepage

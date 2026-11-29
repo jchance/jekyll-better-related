@@ -9,7 +9,7 @@ https://github.com/jchance/jekyll-better-related.
 git clone https://github.com/jchance/jekyll-better-related.git
 cd jekyll-better-related
 bundle install
-bundle exec ruby -Ilib test/better_related_generator_test.rb
+bundle exec rake
 ```
 
 ## Pull Requests
